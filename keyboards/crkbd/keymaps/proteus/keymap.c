@@ -58,7 +58,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 	//|--------+--------+--------+--------+--------+--------|                    |--------+--------+--------+--------+--------+--------|
 	    KC_LCTL, NO_SLSH, NO_MINS, NO_EQL,  NO_PLUS, KC_NO, 			           KC_NO,     KC_4,   KC_5,     KC_6,   KC_0,    KC_NO,
 	//|--------+--------+--------+--------+--------+--------|                    |--------+--------+--------+--------+--------+--------|
-		KC_LSFT, KC_NO,   KC_LALT,LALT(KC_TAB),KC_TAB,KC_CAPS,		        	   KC_NO,     KC_1,   KC_2,     KC_3,   NO_COMM, KC_DOT,
+		LWIN(LALT(KC_K)), KC_NO,   KC_LALT,LALT(KC_TAB),KC_TAB,KC_CAPS,		        	   KC_NO,     KC_1,   KC_2,     KC_3,   NO_COMM, KC_DOT,
 	//|--------+--------+--------+--------+--------+--------+--------|  |--------+--------+--------+--------+--------+--------+--------|
 											KC_TRNS, KC_TRNS,  KC_SPC,    KC_ENT, TG(_COM), KC_RALT
 										//`--------------------------'   `--------------------------'
