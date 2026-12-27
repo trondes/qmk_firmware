@@ -97,7 +97,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     //|--------+--------+--------+--------+--------+--------|                    |--------+--------+--------+--------+--------+--------|
 	    KC_F7,   KC_F8,   KC_F9,   KC_F10, KC_F11,   KC_F12,					   KC_NO,   KC_LSFT, KC_LCTL, KC_LALT, KC_NO,  KC_NO,
 	//|--------+--------+--------+--------+--------+--------|                    |--------+--------+--------+--------+--------+--------|
-		KC_NO,   KC_NO,   KC_NO, LALT(KC_TAB),KC_TAB, KC_NO,                       KC_NO,   KC_NO,   KC_NO,   KC_NO,   KC_NO,  KC_NO,
+		KC_NO,   KC_NO,   KC_NO, LALT(KC_TAB),KC_TAB, DM_PLY1,                    DM_REC1, KC_NO,   KC_NO,   KC_NO,   KC_NO,  KC_NO,
 	//|--------+--------+--------+--------+--------+--------+--------|  |--------+--------+--------+--------+--------+--------+--------|
 										 KC_TRNS, KC_TRNS,  KC_TRNS,     KC_TRNS, KC_TRNS, KC_TRNS
 										//`--------------------------'  `--------------------------'
